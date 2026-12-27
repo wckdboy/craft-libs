@@ -183,8 +183,8 @@ pub trait DockPanels<P> {
     }
 
     /// The host's rows of `panel`'s tab menu, shown after the dock's own tab rows (the default has none): the menu a
-    /// right click opens on `panel`'s tab in a docked group, with
-    /// [`DockConfig::tab_context_menu`](super::DockConfig::tab_context_menu) on, and the rows a docked column's icon
+    /// right click opens on `panel`'s tab in a docked or floating group, with
+    /// [`DockConfig::tab_context_menu`](super::DockConfig::tab_context_menu) on, and the rows a collapsed column's icon
     /// menu ends with. The menu of a collapsible docked column's bar ends with those of the column's first panel. Command
     /// rows run by themselves, except a dock command ([`DockCommands`](super::DockCommands)) in the bar's menu, which
     /// reads the first panel's state and runs on it, whichever group has the focus.
